@@ -1,0 +1,42 @@
+t_strength = 
+[|    UNSKILLED: SEMI_SKILLED: SKILLED: 
+ | 0:       180,          120,      80
+ | 1:       120,          130,     112
+ | 2:       116,          150,     121
+ | 3:        76,          165,     140
+ | 4:        25,          180,     207
+ |];
+u_recruit = 
+[| UNSKILLED: SEMI_SKILLED: SKILLED: 
+ |         2,          350,     380
+ |       380,          380,     377
+ |       380,          380,     377
+ |       380,          380,      80
+ |];
+v_US_SS = [0, 25, 25, 0];
+v_SS_SK = [10, 34, 0, 0];
+v_SK_SS = [1, 183, 4, 1];
+v_SK_US = [318, 5, 2, 0];
+v_SS_US = [258, 0, 2, 124];
+w_redundancy = 
+[| UNSKILLED: SEMI_SKILLED: SKILLED: 
+ |       380,            0,       5
+ |       230,          380,     178
+ |       266,          308,     317
+ |       380,          160,       0
+ |];
+x_short = 
+[| UNSKILLED: SEMI_SKILLED: SKILLED: 
+ |         0,            0,       0
+ |        10,            0,       0
+ |        10,           10,       0
+ |        10,            0,      10
+ |];
+y_overmanning = 
+[| UNSKILLED: SEMI_SKILLED: SKILLED: 
+ |         0,            0,      12
+ |        11,            0,       1
+ |         1,            0,       0
+ |         0,            0,      12
+ |];
+% _objective = 2604.0;
