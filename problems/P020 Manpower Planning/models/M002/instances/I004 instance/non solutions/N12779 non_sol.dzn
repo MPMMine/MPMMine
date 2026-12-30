@@ -1,0 +1,38 @@
+t_strength = 
+[|    UNSKILLED: SEMI_SKILLED: SKILLED: 
+ | 0:       180,          120,      80
+ | 1:       126,          144,     106
+ | 2:       100,          165,     127
+ | 3:        70,          169,     148
+ | 4:        31,          186,     190
+ |];
+u_recruit = 
+[| UNSKILLED: SEMI_SKILLED: SKILLED: 
+ |         2,          378,      98
+ |       379,          376,     379
+ |       368,           24,      12
+ |        11,          156,     380
+ |];
+transfer = array3d(1..4, UNSKILLED..SKILLED, UNSKILLED..SKILLED, [0, 22, 0, 2, 0, 24, 4, 79, 0, 0, 10, 0, 144, 0, 11, 2, 0, 0, 0, 31, 0, 7, 0, 24, 7, 0, 0, 0, 15, 0, 158, 0, 42, 0, 148, 0]);
+w_redundancy = 
+[| UNSKILLED: SEMI_SKILLED: SKILLED: 
+ |        10,          318,       1
+ |       350,          130,     332
+ |       250,            0,       1
+ |       116,            0,     194
+ |];
+x_short = 
+[| UNSKILLED: SEMI_SKILLED: SKILLED: 
+ |        10,           10,      10
+ |         0,           10,      10
+ |         0,            0,      10
+ |         0,           10,       0
+ |];
+y_overmanning = 
+[| UNSKILLED: SEMI_SKILLED: SKILLED: 
+ |         1,            9,       1
+ |         0,           10,       2
+ |         0,            9,       3
+ |        11,            1,       0
+ |];
+% _objective = 103000.0;
